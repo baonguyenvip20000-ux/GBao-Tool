@@ -1,0 +1,5 @@
+{
+  "name": "GBao Tool",
+  "description": "An advanced web application to translate multiple SRT subtitle files simultaneously using the Gemini AI. It features auto-language detection, batch processing, advanced prompting, and helper tools like glossary and name handling, all within a modern, dark-themed interface.",
+  "requestFramePermissions": []
+}

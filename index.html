@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-g" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GBao Tool</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'gray': {
+                '850': '#182030',
+                '950': '#0b0f1a',
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0b0f1a; /* bg-gray-950 fallback */
+        background-image: radial-gradient(circle at top left, #182030, #0b0f1a);
+      }
+      /* Custom scrollbar for horizontal voice library */
+      .voice-scrollbar::-webkit-scrollbar {
+        height: 8px;
+      }
+      .voice-scrollbar::-webkit-scrollbar-track {
+        background: #1a202c; /* gray-800 */
+        border-radius: 10px;
+      }
+      .voice-scrollbar::-webkit-scrollbar-thumb {
+        background: #4a5568; /* gray-600 */
+        border-radius: 10px;
+      }
+      .voice-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #718096; /* gray-500 */
+      }
+      /* Simple fade-in animation for the contact banner */
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fadeIn 0.4s ease-out forwards;
+      }
+      
+      /* Glowing and moving effect for contact text */
+      @keyframes animate-glow-shine {
+        0% { background-position: -200% center; }
+        100% { background-position: 200% center; }
+      }
+      .contact-highlight {
+        background-image: linear-gradient( to right, #a78bfa, #f5d0fe, #a78bfa );
+        background-size: 200% auto;
+        color: transparent;
+        background-clip: text;
+        -webkit-background-clip: text;
+        animation: animate-glow-shine 3s linear infinite;
+        text-shadow: 0 0 5px rgba(192, 132, 252, 0.5), 0 0 10px rgba(192, 132, 252, 0.3);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
